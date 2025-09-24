@@ -19,7 +19,7 @@ extension Project {
     private static func makeAppTargets(name: String, platform: Platform, dependencies: [TargetDependency]) -> [Target] {
         let platform: Platform = platform
         
-        let mainInfoPlist: [String: InfoPlist.Value] = [
+        let mainInfoPlist: InfoPlist.dictionary = [
             "CFBundleShortVersionString": "1.0",
             "CFBundleVersion": "1",
             "CFBundleDevelopmentRegion": "$(DEVELOPMENT_LANGUAGE)",
